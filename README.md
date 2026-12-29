@@ -1,16 +1,26 @@
-# React + Vite
+# JobOrbit
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A responsive job search portal where users can search jobs by role and location, view job details, and keep track of the jobs they have applied to.
 
-Currently, two official plugins are available:
+**Live demo:** https://frontend-job-orbit.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+- Search jobs by role and location
+- Job details page
+- Pagination
+- Applied jobs saved in localStorage, so they stay after a page refresh
+- Responsive on desktop and mobile
 
-## React Compiler
+## Tech stack
+React.js, JavaScript (ES6), Bootstrap, CSS3, Vite
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Run locally
+```bash
+git clone https://github.com/delfin-d/frontend-job-board.git
+cd frontend-job-board
+npm install
+npm run dev
+```
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## What I learned
+Fixed a build failure caused by a Bootstrap import, and now run the production build (`npm run build`) before pushing.
